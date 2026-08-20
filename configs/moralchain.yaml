@@ -1,0 +1,54 @@
+seed: 42
+device: auto
+data:
+  num_samples: 96
+  num_channels: 32
+  sampling_rate: 128
+  window_seconds: 1
+  num_subjects: 8
+  num_environments: 3
+  num_classes: 3
+  train_fraction: 0.7
+  val_fraction: 0.15
+model:
+  bands:
+  - - 1.0
+    - 4.0
+  - - 4.0
+    - 8.0
+  - - 8.0
+    - 12.0
+  - - 13.0
+    - 30.0
+  - - 30.0
+    - 45.0
+  num_regions: 5
+  token_dim: 32
+  transformer_hidden: 64
+  transformer_layers: 1
+  transformer_heads: 4
+  transformer_ff: 128
+  transformer_dropout: 0.2
+  graph_hidden: 32
+  graph_layers: 2
+  causal_dim: 64
+  nuisance_dim: 32
+  moral_dim: 6
+  anchor_dropout: 0.15
+  num_classes: 3
+  num_subjects: 8
+training:
+  batch_size: 16
+  learning_rate: 0.0003
+  weight_decay: 0.0001
+  max_epochs: 2
+  patience: 2
+  grad_clip: 1.0
+  lambda_r: 0.5
+  lambda_i: 0.2
+  lambda_e: 0.1
+  lambda_c: 0.4
+  lambda_x: 0.05
+  lambda_proto: 1.0
+  cf_margin: 0.05
+  output_dir: outputs
