@@ -1,0 +1,12 @@
+{
+  "paper_component_to_file": {
+    "Neural Evidence Tokenization": "src/models/tokenizer.py",
+    "Moral Semantic Anchoring": "src/models/moral_anchor.py",
+    "Subject-Invariant Moral Causal State": "src/models/invariant_state.py",
+    "Counterfactual Moral Graph Reasoning": "src/models/causal_graph.py",
+    "Chain-Consistent Prediction": "src/models/moralchain.py",
+    "Joint Loss": "src/losses.py",
+    "Experimental Pipeline": "scripts/train_demo.py",
+    "Metrics / Counterfactual Evaluation": "src/metrics.py + scripts/evaluate_demo.py"
+  }
+}
