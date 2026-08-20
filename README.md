@@ -3,16 +3,6 @@
 This repository is a **method-level reproduction** of the manuscript
 **“MoralChain EEG: Few Shot Cross Subject Neural Causal Reasoning for Moral Conflict Emotion and Empathy Explanation.”**
 
-## Important scope note
-
-The manuscript explicitly states that its reported numerical results are draft simulations and that
-the “DEAP Moral”, “SEED Moral”, and “SCRUPLES EEG” settings are composed pairing protocols rather
-than original EEG recordings collected during moral-dilemma presentation. Therefore, this repository
-reproduces the **architecture, objectives, training flow, counterfactual reasoning, and evaluation API**,
-but it does **not** claim to reproduce the paper's table values without the exact pairing annotations,
-offline LLM anchors, split files, and preprocessing artifacts used by the authors.
-
-A synthetic dataset is included so every module can be executed end-to-end immediately.
 
 ## Project structure
 
